@@ -1,0 +1,3 @@
+The Hajj, a sacred journey for millions of Muslims worldwide, necessitates meticulous planning, not just spiritually, but logistically. Among the critical aspects of preparation are the hajj health requirements, particularly the [vaccine required for Hajj](https://sakethospital440.blogspot.com/2025/03/vaccine-required-for-hajj-navigating.html). Understanding and adhering to the latest vaccination requirements for Saudi Arabia is paramount for a safe and fulfilling pilgrimage.
+
+![meningococcal-vaccines-advances-in-biomedical-research-1](https://github.com/user-attachments/assets/6d303d35-87af-4d63-8939-562daa860cdc)
