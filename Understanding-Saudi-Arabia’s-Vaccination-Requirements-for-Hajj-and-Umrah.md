@@ -1,0 +1,3 @@
+Hajj and Umrah are two of the most significant religious pilgrimages for Muslims worldwide. Every year, millions of pilgrims travel to Saudi Arabia to perform these sacred rites. Given the large gatherings, the Saudi government has established strict [vaccination requirements for Saudi Arabia](https://sakethospital440.blogspot.com/2025/03/understanding-saudi-arabias-vaccination.html) to protect public health and prevent the spread of infectious diseases. Compliance with these vaccination regulations is mandatory for entry into the kingdom.
+
+![vaccines-for-Hajj-and-Umrah-visas-scaled](https://github.com/user-attachments/assets/34b256cd-0a12-4de9-98da-b4a4f2663128)
