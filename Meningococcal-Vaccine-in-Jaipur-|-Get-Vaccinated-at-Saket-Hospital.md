@@ -1,0 +1,3 @@
+Protect yourself and your loved ones from meningitis with the [meningococcal vaccine in Jaipur](https://www.sakethospital.in/news_post/meningococcal-vaccine-in-jaipur-where-to-get-yours-for-travel-to-saudi-arabia/) at Saket Hospital. Our expert doctors ensure safe and effective immunization for all age groups. Stay protected against life-threatening infections with advanced vaccination services. Book your appointment today at Saket Hospital, the best hospital in Jaipur for preventive care.
+
+![meningococcal-vaccines800 (1)](https://github.com/user-attachments/assets/dcb13518-100a-45a0-9c03-8cabcf40a3d7)
