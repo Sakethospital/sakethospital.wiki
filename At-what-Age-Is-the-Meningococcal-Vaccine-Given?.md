@@ -1,0 +1,3 @@
+Meningococcal disease is a serious bacterial infection that can cause life-threatening conditions such as meningitis and septicemia. Vaccination is the most effective way to prevent the disease, and many countries have specific recommendations for when individuals should receive [meningococcal vaccines](https://saketblog3.wordpress.com/2025/04/03/at-what-age-is-the-meningococcal-vaccine-given/). This article explores the recommended age for the meningococcal vaccine, its importance, and requirements for travellers, particularly those visiting Saudi Arabia for Hajj and Umrah.
+
+![meningococcal-vaccines800](https://github.com/user-attachments/assets/d0d97585-475b-427e-a97b-6aa1b9cdc24f)
