@@ -1,0 +1,2 @@
+Planning a trip to Saudi Arabia? Please ensure you're fully prepared by getting the essential [vaccines for Saudi Arabia travel](https://www.sakethospital.in/news_post/what-vaccines-do-i-need-for-saudi-arabia-hajj/). Key vaccinations, such as those for Meningococcal disease, Hepatitis A, and B, are crucial for a safe and healthy journey. This guide provides all the necessary information to help you comply with Saudi Arabia’s travel health requirements.
+![meningococcal-vaccines800](https://github.com/user-attachments/assets/b62bd579-5b96-490e-b00a-aaba088e35fe)
