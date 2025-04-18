@@ -1,0 +1,3 @@
+Looking for a reliable and quick [meningococcal vaccine near me](https://www.sakethospital.in/news_post/meningococcal-vaccine-in-jaipur-where-to-get-yours-for-travel-to-saudi-arabia/)? Our trusted clinics offer safe, fast, and effective immunization services to protect against meningitis. Conveniently located, we ensure a smooth and efficient vaccination process for individuals and families. Book your appointment today and safeguard your health with expert care. Find the nearest provider and get vaccinated with confidence at affordable prices.
+
+![shutterstock_186335381-22693](https://github.com/user-attachments/assets/700955b0-0d82-4fd7-88e1-f08fc9b95474)
