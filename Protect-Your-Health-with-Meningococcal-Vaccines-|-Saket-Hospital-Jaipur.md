@@ -1,0 +1,2 @@
+Protect your health with Meningococcal Vaccines at Saket Hospital, Jaipur. Our expert team ensures safe and effective immunization to guard against serious infections. Trust Saket Hospital for comprehensive vaccination services and advanced healthcare solutions. Book your [Meningococcal Vaccines](https://www.sakethospital.in/news_post/meningococcal-vaccines-what-you-need-to-know/) appointment today for better protection and peace of mind.
+![jpg](https://github.com/user-attachments/assets/910332a8-df83-4061-b66a-8af49a4b5c8a)
